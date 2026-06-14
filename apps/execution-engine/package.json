@@ -4,10 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "tsc --project tsconfig.build.json",
-    "dev": "tsx watch src/worker.ts",
-    "start": "node dist/worker.js",
+    "build": "node init && tsc --project tsconfig.build.json",
+    "dev": "node init && tsx watch src/worker.ts",
+    "start": "node init && node dist/worker.js",
     "typecheck": "tsc --noEmit",
+    "test": "vitest run --passWithNoTests",
     "clean": "rm -rf dist",
     "lint": "echo 'lint not configured yet'"
   },
@@ -24,4 +25,3 @@
     "typescript": "^6.0.3"
   }
 }
-

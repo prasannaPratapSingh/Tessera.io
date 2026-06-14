@@ -12,8 +12,8 @@
     }
   },
   "scripts": {
-    "build": "tsc --project tsconfig.build.json",
-    "dev": "tsc --project tsconfig.build.json --watch",
+    "build": "node init && tsc --project tsconfig.build.json",
+    "dev": "node init && tsc --project tsconfig.build.json --watch",
     "typecheck": "tsc --noEmit",
     "clean": "rm -rf dist",
     "lint": "eslint ."
