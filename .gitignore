@@ -5,15 +5,12 @@ node_modules/
 dist/
 
 # Environment files
-.env
-.env.local
 .env.*.local
 
 # Turbo
 .turbo/
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -47,3 +44,4 @@ coverage/
 *.tsbuildinfo
 *.d.ts.map
 *config.d.ts
+config.bat
